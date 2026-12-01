@@ -1,0 +1,171 @@
+{
+ "month": "2026-12",
+ "as_of": "2026-12-01",
+ "roles": 125,
+ "employers": 16,
+ "countries": 19,
+ "cloud": 31,
+ "remote": 45,
+ "by_area": [
+  [
+   "Architecture",
+   19
+  ],
+  [
+   "Technical / Development",
+   17
+  ],
+  [
+   "Supply Chain",
+   16
+  ],
+  [
+   "Finance",
+   16
+  ],
+  [
+   "Multi-module",
+   15
+  ],
+  [
+   "EAM / Maintenance",
+   10
+  ],
+  [
+   "Project Management",
+   9
+  ],
+  [
+   "Sales / Presales",
+   7
+  ],
+  [
+   "Manufacturing",
+   7
+  ],
+  [
+   "Projects",
+   3
+  ]
+ ],
+ "by_country": [
+  [
+   "United States",
+   25
+  ],
+  [
+   "Sri Lanka",
+   21
+  ],
+  [
+   "United Kingdom",
+   11
+  ],
+  [
+   "Japan",
+   10
+  ],
+  [
+   "Sweden",
+   10
+  ],
+  [
+   "Netherlands",
+   6
+  ],
+  [
+   "Australia",
+   3
+  ],
+  [
+   "Brazil",
+   3
+  ],
+  [
+   "Austria",
+   3
+  ],
+  [
+   "Switzerland",
+   3
+  ]
+ ],
+ "by_employer": [
+  [
+   "IFS",
+   54
+  ],
+  [
+   "Arcwide",
+   23
+  ],
+  [
+   "GoLive Recruitment",
+   7
+  ],
+  [
+   "Tsunami Tsolutions",
+   5
+  ],
+  [
+   "WIA Systems",
+   5
+  ],
+  [
+   "Inivos",
+   4
+  ],
+  [
+   "Novacura",
+   4
+  ],
+  [
+   "Eqeep",
+   4
+  ],
+  [
+   "12Guide",
+   3
+  ],
+  [
+   "Iconique",
+   3
+  ]
+ ],
+ "by_type": [
+  [
+   "IFS partner",
+   62
+  ],
+  [
+   "IFS vendor",
+   54
+  ],
+  [
+   "Recruiter",
+   7
+  ],
+  [
+   "IFS customer",
+   2
+  ]
+ ],
+ "role_mix": [
+  [
+   "Functional consultant",
+   57
+  ],
+  [
+   "Technical and developer",
+   17
+  ],
+  [
+   "Solution architect",
+   19
+  ],
+  [
+   "Project manager",
+   9
+  ]
+ ]
+}
