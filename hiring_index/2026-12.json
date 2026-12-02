@@ -1,11 +1,11 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-01",
- "roles": 125,
+ "as_of": "2026-12-02",
+ "roles": 126,
  "employers": 16,
- "countries": 19,
- "cloud": 31,
- "remote": 45,
+ "countries": 20,
+ "cloud": 33,
+ "remote": 46,
  "by_area": [
   [
    "Architecture",
@@ -17,11 +17,11 @@
   ],
   [
    "Supply Chain",
-   16
+   17
   ],
   [
    "Finance",
-   16
+   17
   ],
   [
    "Multi-module",
@@ -36,12 +36,12 @@
    9
   ],
   [
-   "Sales / Presales",
+   "Manufacturing",
    7
   ],
   [
-   "Manufacturing",
-   7
+   "Sales / Presales",
+   6
   ],
   [
    "Projects",
@@ -51,7 +51,7 @@
  "by_country": [
   [
    "United States",
-   25
+   24
   ],
   [
    "Sri Lanka",
@@ -93,11 +93,11 @@
  "by_employer": [
   [
    "IFS",
-   54
+   53
   ],
   [
    "Arcwide",
-   23
+   25
   ],
   [
    "GoLive Recruitment",
@@ -135,11 +135,11 @@
  "by_type": [
   [
    "IFS partner",
-   62
+   64
   ],
   [
    "IFS vendor",
-   54
+   53
   ],
   [
    "Recruiter",
@@ -153,7 +153,7 @@
  "role_mix": [
   [
    "Functional consultant",
-   57
+   58
   ],
   [
    "Technical and developer",
