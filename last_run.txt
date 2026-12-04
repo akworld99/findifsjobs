@@ -1,4 +1,4 @@
-Run 2026-12-02 23:09 UTC, 126 jobs on the board
+Run 2026-12-04 02:23 UTC, 125 jobs on the board
 
 IFS                   smartrecruiters   55 jobs
 Arcwide               teamtailor        25 jobs
@@ -16,7 +16,7 @@ Iconique              html               3 jobs
 Xitricon              html               1 jobs
 12Guide               html               3 jobs
 Solika Consulting     html               1 jobs
-BW Energy             workable           2 jobs
+BW Energy             workable           1 jobs
 GoLive Recruitment    wprss              7 jobs
     Cubiq Recruitment: page 249443 chars, 101 links, 16 job-like; sample ['https://www.cubiqrecruitment.com/jobs/research-engineer/', 'https://www.cubiqrecruitment.com/jobs/robotics-field-engineer/', 'https://www.cubiqrecruitment.com/jobs/senior-perception-engineer/', 'https://www.cubiqrecruitment.com/jobs/director-of-brand-marcomms/', 'https://www.cubiqrecruitment.com/jobs/robotics-engineer/']
 Cubiq Recruitment     html               0 jobs

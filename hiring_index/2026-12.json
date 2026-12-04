@@ -1,11 +1,11 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-02",
- "roles": 126,
+ "as_of": "2026-12-04",
+ "roles": 125,
  "employers": 16,
  "countries": 20,
  "cloud": 33,
- "remote": 46,
+ "remote": 45,
  "by_area": [
   [
    "Architecture",
@@ -29,7 +29,7 @@
   ],
   [
    "EAM / Maintenance",
-   10
+   9
   ],
   [
    "Project Management",
@@ -51,7 +51,7 @@
  "by_country": [
   [
    "United States",
-   24
+   23
   ],
   [
    "Sri Lanka",
@@ -104,10 +104,6 @@
    7
   ],
   [
-   "Tsunami Tsolutions",
-   5
-  ],
-  [
    "WIA Systems",
    5
   ],
@@ -117,6 +113,10 @@
   ],
   [
    "Novacura",
+   4
+  ],
+  [
+   "Tsunami Tsolutions",
    4
   ],
   [
@@ -135,7 +135,7 @@
  "by_type": [
   [
    "IFS partner",
-   64
+   63
   ],
   [
    "IFS vendor",
