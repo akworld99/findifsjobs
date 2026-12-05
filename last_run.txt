@@ -1,4 +1,4 @@
-Run 2026-12-04 02:23 UTC, 125 jobs on the board
+Run 2026-12-05 09:36 UTC, 124 jobs on the board
 
 IFS                   smartrecruiters   55 jobs
 Arcwide               teamtailor        25 jobs
@@ -6,7 +6,7 @@ Novacura              teamtailor         4 jobs
 Addovation            teamtailor         0 jobs
 InfoConsulting        recruitee          2 jobs
 Eqeep                 smartrecruiters    4 jobs
-Inivos                workable           4 jobs
+Inivos                workable           3 jobs
 Tsunami Tsolutions    breezy             4 jobs
 WIA Systems           html               5 jobs
 Enterprise Analytics  html               3 jobs
