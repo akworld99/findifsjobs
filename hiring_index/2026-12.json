@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-06",
- "roles": 124,
+ "as_of": "2026-12-07",
+ "roles": 123,
  "employers": 16,
  "countries": 20,
  "cloud": 32,
@@ -36,11 +36,11 @@
    9
   ],
   [
-   "Manufacturing",
-   7
+   "Sales / Presales",
+   6
   ],
   [
-   "Sales / Presales",
+   "Manufacturing",
    6
   ],
   [
@@ -55,7 +55,7 @@
   ],
   [
    "Sri Lanka",
-   21
+   20
   ],
   [
    "United Kingdom",
@@ -108,10 +108,6 @@
    5
   ],
   [
-   "Inivos",
-   4
-  ],
-  [
    "Novacura",
    4
   ],
@@ -128,6 +124,10 @@
    3
   ],
   [
+   "Inivos",
+   3
+  ],
+  [
    "Iconique",
    3
   ]
@@ -135,7 +135,7 @@
  "by_type": [
   [
    "IFS partner",
-   63
+   62
   ],
   [
    "IFS vendor",
@@ -153,7 +153,7 @@
  "role_mix": [
   [
    "Functional consultant",
-   58
+   57
   ],
   [
    "Technical and developer",
