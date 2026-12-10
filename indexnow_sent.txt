@@ -36,6 +36,7 @@ https://findifsjobs.com/ifs-jobs/eam-maintenance-jobs/
 https://findifsjobs.com/ifs-jobs/finance-jobs/
 https://findifsjobs.com/ifs-jobs/functional-consultant/
 https://findifsjobs.com/ifs-jobs/germany/
+https://findifsjobs.com/ifs-jobs/hcm-jobs/
 https://findifsjobs.com/ifs-jobs/ifs-cloud/
 https://findifsjobs.com/ifs-jobs/japan/
 https://findifsjobs.com/ifs-jobs/manufacturing-jobs/
@@ -92,10 +93,8 @@ https://findifsjobs.com/jobs/customer-adoption-consultant-ifs-1a59c1/
 https://findifsjobs.com/jobs/customer-adoption-consultant-ifs-6f95aa/
 https://findifsjobs.com/jobs/customer-success-manager-ifs-0c7819/
 https://findifsjobs.com/jobs/customer-success-manager-manufacturing-erp-ifs-863e2c/
-https://findifsjobs.com/jobs/customer-success-manager-sydney-ifs-938507/
 https://findifsjobs.com/jobs/customer-support-specialist-aerospace-defense-mro-6-month-contract-ifs-cb3dc7/
 https://findifsjobs.com/jobs/data-engineer-ifs-logistics-ifs-c23506/
-https://findifsjobs.com/jobs/delivery-release-coordinator-uat-and-quality-ifs-logistics-ifs-a9a81e/
 https://findifsjobs.com/jobs/erp-consultant-ifs-cloud-finance-arcwide-4f21e6/
 https://findifsjobs.com/jobs/erp-consultant-ifs-cloud-manufacturing-arcwide-adf991/
 https://findifsjobs.com/jobs/erp-consultant-ifs-cloud-supply-chain-arcwide-736137/
@@ -111,6 +110,7 @@ https://findifsjobs.com/jobs/finance-consultant-ifs-cloud-solika-consulting-47a8
 https://findifsjobs.com/jobs/fullstack-ai-engineer-senior-ifs-logistics-ifs-7b9958/
 https://findifsjobs.com/jobs/fullstack-ai-engineer-staff-ifs-logistics-ifs-c99b13/
 https://findifsjobs.com/jobs/functional-consultant-finance-in-ifs-enterprise-analytics-5af3b4/
+https://findifsjobs.com/jobs/functional-consultant-human-capital-management-in-ifs-sl-enterprise-an-73fe29/
 https://findifsjobs.com/jobs/functioneel-consultant-12guide-2aa5fd/
 https://findifsjobs.com/jobs/ifs-business-analyst-enterprise-asset-management-eam-tsunami-tsolution-09f51b/
 https://findifsjobs.com/jobs/ifs-business-analyst-finance-tsunami-tsolutions-3d4f0b/
