@@ -1,18 +1,22 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-10",
- "roles": 124,
+ "as_of": "2026-12-11",
+ "roles": 122,
  "employers": 16,
- "countries": 19,
- "cloud": 33,
+ "countries": 20,
+ "cloud": 34,
  "remote": 45,
  "by_area": [
   [
    "Architecture",
-   20
+   19
   ],
   [
    "Technical / Development",
+   17
+  ],
+  [
+   "Finance",
    17
   ],
   [
@@ -20,28 +24,24 @@
    16
   ],
   [
-   "Finance",
-   16
+   "Multi-module",
+   12
   ],
   [
-   "Multi-module",
-   14
+   "EAM / Maintenance",
+   10
   ],
   [
    "Project Management",
    10
   ],
   [
-   "EAM / Maintenance",
-   9
+   "Manufacturing",
+   6
   ],
   [
    "Sales / Presales",
-   6
-  ],
-  [
-   "Manufacturing",
-   6
+   5
   ],
   [
    "HCM",
@@ -51,23 +51,23 @@
  "by_country": [
   [
    "United States",
-   23
+   22
   ],
   [
    "Sri Lanka",
    21
   ],
   [
-   "United Kingdom",
-   11
-  ],
-  [
    "Japan",
    10
   ],
   [
+   "United Kingdom",
+   9
+  ],
+  [
    "Sweden",
-   10
+   9
   ],
   [
    "Netherlands",
@@ -93,11 +93,11 @@
  "by_employer": [
   [
    "IFS",
-   53
+   49
   ],
   [
    "Arcwide",
-   25
+   26
   ],
   [
    "GoLive Recruitment",
@@ -124,22 +124,22 @@
    4
   ],
   [
-   "12Guide",
+   "Xitricon",
    3
   ],
   [
-   "Inivos",
+   "12Guide",
    3
   ]
  ],
  "by_type": [
   [
    "IFS partner",
-   63
+   65
   ],
   [
    "IFS vendor",
-   53
+   49
   ],
   [
    "Recruiter",
@@ -161,7 +161,7 @@
   ],
   [
    "Solution architect",
-   20
+   19
   ],
   [
    "Project manager",
