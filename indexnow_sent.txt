@@ -80,7 +80,6 @@ https://findifsjobs.com/ifs-partners/sweden/
 https://findifsjobs.com/ifs-partners/uk/
 https://findifsjobs.com/ifs-partners/usa/
 https://findifsjobs.com/ifs-recruiters/
-https://findifsjobs.com/jobs/ai-solution-architect-erp-ifs-ae9b21/
 https://findifsjobs.com/jobs/ai-solution-architect-ifs-6a03c2/
 https://findifsjobs.com/jobs/business-solution-architect-12guide-8b49a6/
 https://findifsjobs.com/jobs/business-system-consultant-novacura-6ebf06/
@@ -118,6 +117,7 @@ https://findifsjobs.com/jobs/ifs-business-analyst-projects-tsunami-tsolutions-3d
 https://findifsjobs.com/jobs/ifs-business-analyst-supply-chain-management-scm-tsunami-tsolutions-74dd6b/
 https://findifsjobs.com/jobs/ifs-cloud-solution-architect-ifs-logistics-ifs-e5dbb0/
 https://findifsjobs.com/jobs/ifs-delivery-director-japan-ifs-550be9/
+https://findifsjobs.com/jobs/ifs-eam-consultant-xitricon-fa2530/
 https://findifsjobs.com/jobs/ifs-erp-consultant-arcwide-f314f3/
 https://findifsjobs.com/jobs/ifs-erp-finance-consultant-arcwide-f98f3a/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-39a32e/
@@ -156,8 +156,8 @@ https://findifsjobs.com/jobs/lead-technical-consultant-ifs-wia-systems-f8ceaa/
 https://findifsjobs.com/jobs/medior-erp-finance-consultant-eqeep-3eebcb/
 https://findifsjobs.com/jobs/observability-support-engineer-trust-intelligence-ifs-ef985b/
 https://findifsjobs.com/jobs/oracle-database-administrator-infoconsulting-4c1e3d/
+https://findifsjobs.com/jobs/order-to-cash-specialist-arcwide-a2c592/
 https://findifsjobs.com/jobs/pre-sales-consultant-benelux-ultimo-ifs-786492/
-https://findifsjobs.com/jobs/pre-sales-consultant-eam-ifs-598151/
 https://findifsjobs.com/jobs/pre-sales-consultant-eam-usa-ultimo-ifs-8b2f17/
 https://findifsjobs.com/jobs/presales-business-solutions-architect-supply-chain-ifs-f69f84/
 https://findifsjobs.com/jobs/presales-solution-consultant-energy-and-resources-ifs-2fb27f/
@@ -167,8 +167,6 @@ https://findifsjobs.com/jobs/project-manager-technical-functional-eam-manufactur
 https://findifsjobs.com/jobs/senior-ai-business-analyst-project-manager-igt1-ifs-fac22a/
 https://findifsjobs.com/jobs/senior-business-analyst-igt1-ifs-1d9b76/
 https://findifsjobs.com/jobs/senior-consultant-aerospace-defense-ifs-533c43/
-https://findifsjobs.com/jobs/senior-customer-success-manager-europe-north-ifs-f2b6d9/
-https://findifsjobs.com/jobs/senior-customer-success-manager-europe-west-ifs-cd01e5/
 https://findifsjobs.com/jobs/senior-functional-consultant-ifs-3dab11/
 https://findifsjobs.com/jobs/senior-functional-consultant-scm-in-ifs-enterprise-analytics-787101/
 https://findifsjobs.com/jobs/senior-ifs-finance-consultant-golive-recruitment-be14e0/

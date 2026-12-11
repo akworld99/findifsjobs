@@ -1,1 +1,1 @@
-IndexNow: sent 2 new and 2 removed addresses, status 200
+IndexNow: sent 2 new and 4 removed addresses, status 200
