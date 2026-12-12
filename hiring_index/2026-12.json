@@ -1,15 +1,15 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-11",
- "roles": 122,
+ "as_of": "2026-12-12",
+ "roles": 118,
  "employers": 16,
  "countries": 20,
  "cloud": 34,
- "remote": 45,
+ "remote": 43,
  "by_area": [
   [
    "Architecture",
-   19
+   18
   ],
   [
    "Technical / Development",
@@ -25,7 +25,7 @@
   ],
   [
    "Multi-module",
-   12
+   11
   ],
   [
    "EAM / Maintenance",
@@ -33,14 +33,14 @@
   ],
   [
    "Project Management",
-   10
-  ],
-  [
-   "Manufacturing",
-   6
+   9
   ],
   [
    "Sales / Presales",
+   5
+  ],
+  [
+   "Manufacturing",
    5
   ],
   [
@@ -51,11 +51,11 @@
  "by_country": [
   [
    "United States",
-   22
+   21
   ],
   [
    "Sri Lanka",
-   21
+   20
   ],
   [
    "Japan",
@@ -71,11 +71,7 @@
   ],
   [
    "Netherlands",
-   6
-  ],
-  [
-   "Australia",
-   3
+   5
   ],
   [
    "Austria",
@@ -86,6 +82,10 @@
    3
   ],
   [
+   "Australia",
+   2
+  ],
+  [
    "Denmark",
    2
   ]
@@ -93,7 +93,7 @@
  "by_employer": [
   [
    "IFS",
-   49
+   46
   ],
   [
    "Arcwide",
@@ -120,26 +120,26 @@
    4
   ],
   [
-   "Eqeep",
-   4
-  ],
-  [
    "Xitricon",
    3
   ],
   [
    "12Guide",
    3
+  ],
+  [
+   "Inivos",
+   3
   ]
  ],
  "by_type": [
   [
    "IFS partner",
-   65
+   64
   ],
   [
    "IFS vendor",
-   49
+   46
   ],
   [
    "Recruiter",
@@ -153,7 +153,7 @@
  "role_mix": [
   [
    "Functional consultant",
-   58
+   56
   ],
   [
    "Technical and developer",
@@ -161,11 +161,11 @@
   ],
   [
    "Solution architect",
-   19
+   18
   ],
   [
    "Project manager",
-   10
+   9
   ]
  ]
 }
