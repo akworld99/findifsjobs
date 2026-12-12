@@ -80,7 +80,6 @@ https://findifsjobs.com/ifs-partners/sweden/
 https://findifsjobs.com/ifs-partners/uk/
 https://findifsjobs.com/ifs-partners/usa/
 https://findifsjobs.com/ifs-recruiters/
-https://findifsjobs.com/jobs/ai-solution-architect-ifs-6a03c2/
 https://findifsjobs.com/jobs/business-solution-architect-12guide-8b49a6/
 https://findifsjobs.com/jobs/business-system-consultant-novacura-6ebf06/
 https://findifsjobs.com/jobs/cloud-solutions-designer-ifs-logistics-ifs-312885/
@@ -102,7 +101,6 @@ https://findifsjobs.com/jobs/erp-developer-ifs-cloud-oracle-pl-sql-golive-recrui
 https://findifsjobs.com/jobs/erp-enterprise-asset-management-consultant-eqeep-46f729/
 https://findifsjobs.com/jobs/erp-finance-consultant-arcwide-6970b9/
 https://findifsjobs.com/jobs/erp-fsm-pso-consultant-eqeep-f5dbe6/
-https://findifsjobs.com/jobs/erp-manufacturing-consultant-eqeep-c0e8d6/
 https://findifsjobs.com/jobs/erp-project-manager-arcwide-cc88ec/
 https://findifsjobs.com/jobs/erp-solutions-manager-arcwide-65fbd4/
 https://findifsjobs.com/jobs/finance-consultant-ifs-cloud-solika-consulting-47a897/
@@ -164,9 +162,7 @@ https://findifsjobs.com/jobs/presales-solution-consultant-energy-and-resources-i
 https://findifsjobs.com/jobs/principal-customer-success-manager-ifs-05a924/
 https://findifsjobs.com/jobs/project-manager-ifs-spain-arcwide-086f90/
 https://findifsjobs.com/jobs/project-manager-technical-functional-eam-manufacturing-implementation-3a12a3/
-https://findifsjobs.com/jobs/senior-ai-business-analyst-project-manager-igt1-ifs-fac22a/
 https://findifsjobs.com/jobs/senior-business-analyst-igt1-ifs-1d9b76/
-https://findifsjobs.com/jobs/senior-consultant-aerospace-defense-ifs-533c43/
 https://findifsjobs.com/jobs/senior-functional-consultant-ifs-3dab11/
 https://findifsjobs.com/jobs/senior-functional-consultant-scm-in-ifs-enterprise-analytics-787101/
 https://findifsjobs.com/jobs/senior-ifs-finance-consultant-golive-recruitment-be14e0/
