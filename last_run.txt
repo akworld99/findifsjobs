@@ -1,7 +1,7 @@
-Run 2026-12-13 14:51 UTC, 118 jobs on the board
+Run 2026-12-14 16:08 UTC, 116 jobs on the board
 
-IFS                   smartrecruiters   48 jobs
-Arcwide               teamtailor        22 jobs
+IFS                   smartrecruiters   50 jobs
+Arcwide               teamtailor        23 jobs
 Novacura              teamtailor         4 jobs
 Addovation            teamtailor         0 jobs
 InfoConsulting        recruitee          2 jobs
@@ -21,4 +21,4 @@ GoLive Recruitment    wprss              7 jobs
     Cubiq Recruitment: page 253036 chars, 101 links, 16 job-like; sample ['https://www.cubiqrecruitment.com/jobs/research-engineer/', 'https://www.cubiqrecruitment.com/jobs/robotics-field-engineer/', 'https://www.cubiqrecruitment.com/jobs/senior-perception-engineer/', 'https://www.cubiqrecruitment.com/jobs/director-of-brand-marcomms/', 'https://www.cubiqrecruitment.com/jobs/robotics-engineer/']
 Cubiq Recruitment     html               0 jobs
 
-Closed jobs removed: 0. Locations found on the employer's own page: 0.
+Closed jobs removed: 3. Locations found on the employer's own page: 0.
