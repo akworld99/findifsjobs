@@ -28,14 +28,12 @@ https://findifsjobs.com/ifs-hiring-index/2026-12/
 https://findifsjobs.com/ifs-hiring-report/
 https://findifsjobs.com/ifs-jobs/architecture-jobs/
 https://findifsjobs.com/ifs-jobs/australia/
-https://findifsjobs.com/ifs-jobs/austria/
 https://findifsjobs.com/ifs-jobs/brazil/
 https://findifsjobs.com/ifs-jobs/contract/
 https://findifsjobs.com/ifs-jobs/denmark/
 https://findifsjobs.com/ifs-jobs/eam-maintenance-jobs/
 https://findifsjobs.com/ifs-jobs/finance-jobs/
 https://findifsjobs.com/ifs-jobs/functional-consultant/
-https://findifsjobs.com/ifs-jobs/germany/
 https://findifsjobs.com/ifs-jobs/hcm-jobs/
 https://findifsjobs.com/ifs-jobs/ifs-cloud/
 https://findifsjobs.com/ifs-jobs/japan/
@@ -80,6 +78,7 @@ https://findifsjobs.com/ifs-partners/sweden/
 https://findifsjobs.com/ifs-partners/uk/
 https://findifsjobs.com/ifs-partners/usa/
 https://findifsjobs.com/ifs-recruiters/
+https://findifsjobs.com/jobs/ai-transformation-consultant-igt1-ifs-d78d5e/
 https://findifsjobs.com/jobs/business-solution-architect-12guide-8b49a6/
 https://findifsjobs.com/jobs/business-system-consultant-novacura-6ebf06/
 https://findifsjobs.com/jobs/cloud-solutions-designer-ifs-logistics-ifs-312885/
@@ -117,7 +116,6 @@ https://findifsjobs.com/jobs/ifs-cloud-solution-architect-ifs-logistics-ifs-e5db
 https://findifsjobs.com/jobs/ifs-delivery-director-japan-ifs-550be9/
 https://findifsjobs.com/jobs/ifs-eam-consultant-xitricon-fa2530/
 https://findifsjobs.com/jobs/ifs-erp-consultant-arcwide-f314f3/
-https://findifsjobs.com/jobs/ifs-erp-finance-consultant-arcwide-f98f3a/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-39a32e/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-7adff3/
 https://findifsjobs.com/jobs/ifs-finance-consultant-arcwide-a4b61d/
@@ -132,15 +130,12 @@ https://findifsjobs.com/jobs/ifs-project-consultant-iconique-b6adfc/
 https://findifsjobs.com/jobs/ifs-project-manager-igt1-ifs-df07e8/
 https://findifsjobs.com/jobs/ifs-project-manager-sri-lanka-wia-systems-fa19e2/
 https://findifsjobs.com/jobs/ifs-projects-consultant-arcwide-ee7361/
-https://findifsjobs.com/jobs/ifs-pso-consultant-xitricon-3817a5/
 https://findifsjobs.com/jobs/ifs-service-and-maintenance-consultant-arcwide-ff01d9/
 https://findifsjobs.com/jobs/ifs-solution-architect-arcwide-35788e/
 https://findifsjobs.com/jobs/ifs-solution-architect-arcwide-e204a8/
 https://findifsjobs.com/jobs/ifs-solution-architect-golive-recruitment-ca37ec/
 https://findifsjobs.com/jobs/ifs-solution-architect-golive-recruitment-edb8f8/
 https://findifsjobs.com/jobs/ifs-supply-chain-consultant-arcwide-b15046/
-https://findifsjobs.com/jobs/ifs-supply-chain-consultant-arcwide-b982cf/
-https://findifsjobs.com/jobs/ifs-supply-chain-consultant-germany-arcwide-addab0/
 https://findifsjobs.com/jobs/ifs-support-engineer-ifs-29e156/
 https://findifsjobs.com/jobs/ifs-technical-business-consultant-arcwide-c630dd/
 https://findifsjobs.com/jobs/ifs-technical-consultant-kaizens-group-e473f0/
@@ -180,6 +175,7 @@ https://findifsjobs.com/jobs/senior-presales-consultant-enterprise-asset-managem
 https://findifsjobs.com/jobs/senior-project-manager-aerospace-defense-uae-ifs-8b4dfb/
 https://findifsjobs.com/jobs/senior-project-manager-ifs-3b2143/
 https://findifsjobs.com/jobs/senior-software-engineer-ai-novacura-novacura-4a8cc1/
+https://findifsjobs.com/jobs/senior-solution-architect-aerospace-defence-ifs-fb286a/
 https://findifsjobs.com/jobs/senior-solution-architect-ifs-0ef49a/
 https://findifsjobs.com/jobs/senior-support-engineer-ifs-41ea07/
 https://findifsjobs.com/jobs/service-maintenance-consultant-arcwide-7c63c0/
