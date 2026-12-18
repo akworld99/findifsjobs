@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-17",
- "roles": 118,
+ "as_of": "2026-12-18",
+ "roles": 117,
  "employers": 16,
  "countries": 20,
  "cloud": 31,
@@ -20,11 +20,11 @@
    17
   ],
   [
-   "Supply Chain",
-   14
+   "Multi-module",
+   13
   ],
   [
-   "Multi-module",
+   "Supply Chain",
    13
   ],
   [
@@ -50,12 +50,12 @@
  ],
  "by_country": [
   [
-   "Sri Lanka",
+   "United States",
    21
   ],
   [
-   "United States",
-   21
+   "Sri Lanka",
+   20
   ],
   [
    "Japan",
@@ -93,7 +93,7 @@
  "by_employer": [
   [
    "IFS",
-   49
+   48
   ],
   [
    "Arcwide",
@@ -139,7 +139,7 @@
   ],
   [
    "IFS vendor",
-   49
+   48
   ],
   [
    "Recruiter",
