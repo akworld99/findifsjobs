@@ -28,6 +28,7 @@ https://findifsjobs.com/ifs-hiring-index/2026-12/
 https://findifsjobs.com/ifs-hiring-report/
 https://findifsjobs.com/ifs-jobs/architecture-jobs/
 https://findifsjobs.com/ifs-jobs/australia/
+https://findifsjobs.com/ifs-jobs/austria/
 https://findifsjobs.com/ifs-jobs/brazil/
 https://findifsjobs.com/ifs-jobs/contract/
 https://findifsjobs.com/ifs-jobs/denmark/
@@ -118,6 +119,7 @@ https://findifsjobs.com/jobs/ifs-eam-consultant-xitricon-fa2530/
 https://findifsjobs.com/jobs/ifs-erp-consultant-arcwide-f314f3/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-39a32e/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-7adff3/
+https://findifsjobs.com/jobs/ifs-erp-solution-architect-dach-region-arcwide-eb4366/
 https://findifsjobs.com/jobs/ifs-finance-consultant-arcwide-a4b61d/
 https://findifsjobs.com/jobs/ifs-finance-consultant-germany-arcwide-e304e8/
 https://findifsjobs.com/jobs/ifs-finance-consultant-iconique-03554d/
@@ -139,7 +141,6 @@ https://findifsjobs.com/jobs/ifs-solution-architect-golive-recruitment-edb8f8/
 https://findifsjobs.com/jobs/ifs-supply-chain-consultant-arcwide-b15046/
 https://findifsjobs.com/jobs/ifs-support-engineer-ifs-29e156/
 https://findifsjobs.com/jobs/ifs-technical-business-consultant-arcwide-c630dd/
-https://findifsjobs.com/jobs/ifs-technical-consultant-kaizens-group-e473f0/
 https://findifsjobs.com/jobs/ifs-technical-developer-golive-recruitment-28a557/
 https://findifsjobs.com/jobs/implementation-consultant-eam-ultimo-uk-ifs-5a483d/
 https://findifsjobs.com/jobs/junior-cost-controller-bw-energy-de4484/
@@ -163,8 +164,6 @@ https://findifsjobs.com/jobs/senior-functional-consultant-ifs-3dab11/
 https://findifsjobs.com/jobs/senior-functional-consultant-scm-in-ifs-enterprise-analytics-787101/
 https://findifsjobs.com/jobs/senior-ifs-finance-consultant-golive-recruitment-be14e0/
 https://findifsjobs.com/jobs/senior-ifs-manufacturing-consultant-golive-recruitment-500384/
-https://findifsjobs.com/jobs/senior-ifs-software-engineer-kaizens-group-52bcfe/
-https://findifsjobs.com/jobs/senior-ifs-supply-chain-consultant-kaizens-group-b18a2e/
 https://findifsjobs.com/jobs/senior-lead-customer-success-manager-ifs-2619c1/
 https://findifsjobs.com/jobs/senior-lead-customer-success-manager-ifs-65f75f/
 https://findifsjobs.com/jobs/senior-lead-eam-consultant-igt1-ifs-0b0410/
