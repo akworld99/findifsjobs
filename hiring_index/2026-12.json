@@ -1,11 +1,11 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "roles": 115,
  "employers": 15,
- "countries": 20,
- "cloud": 32,
- "remote": 40,
+ "countries": 19,
+ "cloud": 31,
+ "remote": 39,
  "by_area": [
   [
    "Architecture",
@@ -13,7 +13,7 @@
   ],
   [
    "Finance",
-   17
+   16
   ],
   [
    "Technical / Development",
@@ -21,11 +21,11 @@
   ],
   [
    "Multi-module",
-   13
+   14
   ],
   [
    "Supply Chain",
-   12
+   13
   ],
   [
    "EAM / Maintenance",
@@ -33,7 +33,7 @@
   ],
   [
    "Project Management",
-   9
+   8
   ],
   [
    "Sales / Presales",
@@ -55,7 +55,7 @@
   ],
   [
    "Sri Lanka",
-   17
+   16
   ],
   [
    "Japan",
@@ -74,11 +74,11 @@
    5
   ],
   [
-   "Australia",
-   3
+   "United Arab Emirates",
+   4
   ],
   [
-   "United Arab Emirates",
+   "Australia",
    3
   ],
   [
@@ -97,7 +97,7 @@
   ],
   [
    "Arcwide",
-   24
+   23
   ],
   [
    "GoLive Recruitment",
@@ -106,6 +106,10 @@
   [
    "WIA Systems",
    5
+  ],
+  [
+   "Iconique",
+   4
   ],
   [
    "Enterprise Analytics",
@@ -125,10 +129,6 @@
   ],
   [
    "12Guide",
-   3
-  ],
-  [
-   "Inivos",
    3
   ]
  ],
@@ -165,7 +165,7 @@
   ],
   [
    "Project manager",
-   9
+   8
   ]
  ]
 }
