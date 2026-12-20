@@ -121,7 +121,6 @@ https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-39a32e/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-7adff3/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-dach-region-arcwide-eb4366/
 https://findifsjobs.com/jobs/ifs-finance-consultant-arcwide-a4b61d/
-https://findifsjobs.com/jobs/ifs-finance-consultant-germany-arcwide-e304e8/
 https://findifsjobs.com/jobs/ifs-finance-consultant-iconique-03554d/
 https://findifsjobs.com/jobs/ifs-finance-consultant-xitricon-e750b5/
 https://findifsjobs.com/jobs/ifs-finance-functional-consultant-iconique-19a1b2/
@@ -130,7 +129,6 @@ https://findifsjobs.com/jobs/ifs-hr-consultant-xitricon-13a87e/
 https://findifsjobs.com/jobs/ifs-hr-hcm-consultant-golive-recruitment-cc2541/
 https://findifsjobs.com/jobs/ifs-manufacturing-consultant-arcwide-652663/
 https://findifsjobs.com/jobs/ifs-project-consultant-iconique-b6adfc/
-https://findifsjobs.com/jobs/ifs-project-manager-igt1-ifs-df07e8/
 https://findifsjobs.com/jobs/ifs-project-manager-sri-lanka-wia-systems-fa19e2/
 https://findifsjobs.com/jobs/ifs-projects-consultant-arcwide-ee7361/
 https://findifsjobs.com/jobs/ifs-service-and-maintenance-consultant-arcwide-ff01d9/
@@ -139,6 +137,7 @@ https://findifsjobs.com/jobs/ifs-solution-architect-arcwide-e204a8/
 https://findifsjobs.com/jobs/ifs-solution-architect-golive-recruitment-ca37ec/
 https://findifsjobs.com/jobs/ifs-solution-architect-golive-recruitment-edb8f8/
 https://findifsjobs.com/jobs/ifs-supply-chain-consultant-arcwide-b15046/
+https://findifsjobs.com/jobs/ifs-supply-chain-consultant-iconique-4f9d13/
 https://findifsjobs.com/jobs/ifs-support-engineer-ifs-29e156/
 https://findifsjobs.com/jobs/ifs-technical-business-consultant-arcwide-c630dd/
 https://findifsjobs.com/jobs/ifs-technical-developer-golive-recruitment-28a557/
@@ -166,6 +165,7 @@ https://findifsjobs.com/jobs/senior-ifs-finance-consultant-golive-recruitment-be
 https://findifsjobs.com/jobs/senior-ifs-manufacturing-consultant-golive-recruitment-500384/
 https://findifsjobs.com/jobs/senior-lead-customer-success-manager-ifs-2619c1/
 https://findifsjobs.com/jobs/senior-lead-customer-success-manager-ifs-65f75f/
+https://findifsjobs.com/jobs/senior-lead-customer-success-manager-ifs-b5d758/
 https://findifsjobs.com/jobs/senior-lead-eam-consultant-igt1-ifs-0b0410/
 https://findifsjobs.com/jobs/senior-lead-ifs-finance-consultant-igt1-ifs-aef017/
 https://findifsjobs.com/jobs/senior-lead-ifs-hcm-consultant-igt1-ifs-f25a1e/
