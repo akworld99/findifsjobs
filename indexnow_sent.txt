@@ -28,7 +28,6 @@ https://findifsjobs.com/ifs-hiring-index/2026-12/
 https://findifsjobs.com/ifs-hiring-report/
 https://findifsjobs.com/ifs-jobs/architecture-jobs/
 https://findifsjobs.com/ifs-jobs/australia/
-https://findifsjobs.com/ifs-jobs/austria/
 https://findifsjobs.com/ifs-jobs/brazil/
 https://findifsjobs.com/ifs-jobs/contract/
 https://findifsjobs.com/ifs-jobs/denmark/
@@ -117,7 +116,6 @@ https://findifsjobs.com/jobs/ifs-cloud-solution-architect-ifs-logistics-ifs-e5db
 https://findifsjobs.com/jobs/ifs-delivery-director-japan-ifs-550be9/
 https://findifsjobs.com/jobs/ifs-eam-consultant-xitricon-fa2530/
 https://findifsjobs.com/jobs/ifs-erp-consultant-arcwide-f314f3/
-https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-39a32e/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-arcwide-7adff3/
 https://findifsjobs.com/jobs/ifs-erp-solution-architect-dach-region-arcwide-eb4366/
 https://findifsjobs.com/jobs/ifs-finance-consultant-arcwide-a4b61d/
@@ -187,7 +185,6 @@ https://findifsjobs.com/jobs/solution-architect-ifs-manufacturing-sweden-norway-
 https://findifsjobs.com/jobs/solution-architect-novacura-c32a39/
 https://findifsjobs.com/jobs/solution-architect-pre-sales-europe-north-ifs-0d58fc/
 https://findifsjobs.com/jobs/systems-engineer-inivos-516917/
-https://findifsjobs.com/jobs/technical-consultant-eam-manufacturing-implementation-ultimo-us-ifs-8e8ac6/
 https://findifsjobs.com/jobs/technical-consultant-ifs-wia-systems-aae7d2/
 https://findifsjobs.com/jobs/technical-presales-architect-ifs-4db70a/
 https://findifsjobs.com/jobs/technical-presales-architect-ifs-5ea318/
