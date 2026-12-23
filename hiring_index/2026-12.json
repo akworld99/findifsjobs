@@ -1,23 +1,23 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-22",
- "roles": 113,
+ "as_of": "2026-12-23",
+ "roles": 114,
  "employers": 15,
- "countries": 19,
- "cloud": 30,
- "remote": 38,
+ "countries": 20,
+ "cloud": 31,
+ "remote": 39,
  "by_area": [
   [
    "Architecture",
    19
   ],
   [
-   "Finance",
+   "Technical / Development",
    16
   ],
   [
-   "Technical / Development",
-   15
+   "Finance",
+   16
   ],
   [
    "Multi-module",
@@ -124,18 +124,18 @@
    4
   ],
   [
-   "Xitricon",
+   "InfoConsulting",
    3
   ],
   [
-   "12Guide",
+   "Xitricon",
    3
   ]
  ],
  "by_type": [
   [
    "IFS partner",
-   58
+   59
   ],
   [
    "IFS vendor",
@@ -157,7 +157,7 @@
   ],
   [
    "Technical and developer",
-   15
+   16
   ],
   [
    "Solution architect",
