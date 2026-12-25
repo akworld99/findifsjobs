@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-24",
- "roles": 114,
+ "as_of": "2026-12-25",
+ "roles": 112,
  "employers": 15,
  "countries": 20,
  "cloud": 31,
@@ -12,12 +12,12 @@
    19
   ],
   [
-   "Technical / Development",
+   "Finance",
    16
   ],
   [
-   "Finance",
-   16
+   "Technical / Development",
+   15
   ],
   [
    "Multi-module",
@@ -25,7 +25,7 @@
   ],
   [
    "Supply Chain",
-   13
+   12
   ],
   [
    "EAM / Maintenance",
@@ -55,7 +55,7 @@
   ],
   [
    "Sri Lanka",
-   16
+   14
   ],
   [
    "Japan",
@@ -93,7 +93,7 @@
  "by_employer": [
   [
    "IFS",
-   47
+   45
   ],
   [
    "Arcwide",
@@ -139,7 +139,7 @@
   ],
   [
    "IFS vendor",
-   47
+   45
   ],
   [
    "Recruiter",
@@ -153,11 +153,11 @@
  "role_mix": [
   [
    "Functional consultant",
-   53
+   52
   ],
   [
    "Technical and developer",
-   16
+   15
   ],
   [
    "Solution architect",
