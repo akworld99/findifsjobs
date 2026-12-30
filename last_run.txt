@@ -1,4 +1,4 @@
-Run 2026-12-29 08:43 UTC, 115 jobs on the board
+Run 2026-12-30 08:20 UTC, 115 jobs on the board
 
 IFS                   smartrecruiters   47 jobs
 Arcwide               teamtailor        22 jobs
@@ -7,7 +7,7 @@ Addovation            teamtailor         0 jobs
 InfoConsulting        recruitee          3 jobs
 Eqeep                 smartrecruiters    3 jobs
 Inivos                workable           3 jobs
-Tsunami Tsolutions    breezy             4 jobs
+Tsunami Tsolutions    breezy             3 jobs
 WIA Systems           html               5 jobs
 Enterprise Analytics  html               4 jobs
     Kaizens Group: page 114363 chars, 36 links, 6 job-like; sample ['https://kaizens.co.uk/careers/full-stack-developer-2', 'https://kaizens.co.uk/careers/software-engineer', 'https://kaizens.co.uk/careers/ai-engineer-associate', 'https://kaizens.co.uk/careers/data-scientist', 'https://kaizens.co.uk/careers/ai-ml-engineer']
@@ -17,7 +17,7 @@ Xitricon              html               2 jobs
 12Guide               html               3 jobs
 Solika Consulting     html               1 jobs
 BW Energy             workable           4 jobs
-GoLive Recruitment    wprss           FAILED  <urlopen error timed out>
+GoLive Recruitment    wprss              7 jobs
     Cubiq Recruitment: page 253038 chars, 101 links, 16 job-like; sample ['https://www.cubiqrecruitment.com/jobs/research-engineer/', 'https://www.cubiqrecruitment.com/jobs/robotics-field-engineer/', 'https://www.cubiqrecruitment.com/jobs/senior-perception-engineer/', 'https://www.cubiqrecruitment.com/jobs/director-of-brand-marcomms/', 'https://www.cubiqrecruitment.com/jobs/robotics-engineer/']
 Cubiq Recruitment     html               0 jobs
 
