@@ -1,0 +1,171 @@
+{
+ "month": "2027-01",
+ "as_of": "2027-01-01",
+ "roles": 114,
+ "employers": 15,
+ "countries": 21,
+ "cloud": 31,
+ "remote": 38,
+ "by_area": [
+  [
+   "Architecture",
+   19
+  ],
+  [
+   "Finance",
+   18
+  ],
+  [
+   "Technical / Development",
+   15
+  ],
+  [
+   "Multi-module",
+   14
+  ],
+  [
+   "Supply Chain",
+   12
+  ],
+  [
+   "EAM / Maintenance",
+   9
+  ],
+  [
+   "Project Management",
+   8
+  ],
+  [
+   "Sales / Presales",
+   5
+  ],
+  [
+   "Manufacturing",
+   5
+  ],
+  [
+   "HCM",
+   3
+  ]
+ ],
+ "by_country": [
+  [
+   "United States",
+   19
+  ],
+  [
+   "Sri Lanka",
+   14
+  ],
+  [
+   "Japan",
+   10
+  ],
+  [
+   "United Kingdom",
+   9
+  ],
+  [
+   "Sweden",
+   9
+  ],
+  [
+   "Netherlands",
+   5
+  ],
+  [
+   "United Arab Emirates",
+   4
+  ],
+  [
+   "Singapore",
+   3
+  ],
+  [
+   "Australia",
+   3
+  ],
+  [
+   "Switzerland",
+   3
+  ]
+ ],
+ "by_employer": [
+  [
+   "IFS",
+   45
+  ],
+  [
+   "Arcwide",
+   22
+  ],
+  [
+   "GoLive Recruitment",
+   7
+  ],
+  [
+   "WIA Systems",
+   5
+  ],
+  [
+   "BW Energy",
+   4
+  ],
+  [
+   "Iconique",
+   4
+  ],
+  [
+   "Enterprise Analytics",
+   4
+  ],
+  [
+   "Novacura",
+   4
+  ],
+  [
+   "InfoConsulting",
+   3
+  ],
+  [
+   "Xitricon",
+   3
+  ]
+ ],
+ "by_type": [
+  [
+   "IFS partner",
+   58
+  ],
+  [
+   "IFS vendor",
+   45
+  ],
+  [
+   "Recruiter",
+   7
+  ],
+  [
+   "IFS customer",
+   4
+  ]
+ ],
+ "role_mix": [
+  [
+   "Functional consultant",
+   52
+  ],
+  [
+   "Technical and developer",
+   15
+  ],
+  [
+   "Solution architect",
+   19
+  ],
+  [
+   "Project manager",
+   8
+  ]
+ ]
+}
